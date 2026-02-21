@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kawaii-pink: #ffdeeb;
+  --color-kawaii-blue: #d0f4f7;
+  --color-kawaii-purple: #e2d1f9;
+}
